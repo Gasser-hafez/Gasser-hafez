@@ -25,6 +25,7 @@
 | 🎙️ **[Fawa2ly · فوقلي](https://github.com/Gasser-hafez/fawa2ly)** | A live interview assistant for Windows. It listens to the call, detects each question in real time, and streams 3–5 short lines to say, grounded in your own CV, in English or Egyptian Arabic. Works with 11 cloud LLM providers or fully offline (local Whisper + Ollama), 60+ role presets, after-call review and signed auto-updates. | Python · Rust · Tauri · JavaScript |
 | 🍿 **[Rilio](https://github.com/Gasser-hafez/Rilio)** | A Windows app + Chrome/Edge extension that keeps every movie and show you want to watch in one place. Watch in-app, auto-track episodes, watch together with friends, get recommendations. [⬇️ Download](https://github.com/Gasser-hafez/Rilio/releases/latest) | JavaScript · Electron · Python |
 | 🤖 **[GassoorAgent](https://github.com/Gasser-hafez/GassoorAgent)** | A desktop AI agent built on [goose](https://github.com/aaif-goose/goose) with a fully redesigned UI, light/dark themes, text scaling and a usage dashboard. [⬇️ Download](https://github.com/Gasser-hafez/GassoorAgent/releases) | Rust · TypeScript · Electron |
+| ✍️ **[ConvertToHandwritten](https://github.com/Gasser-hafez/converttohandwritten-showcase)** | A bilingual web app that turns typed Arabic and English into handwritten notebook pages or print-ready documents, with a custom Canvas renderer and layered Photoshop exports. [Try it live](https://converttohandwritten.com/) | JavaScript · Canvas 2D · Node.js · Supabase |
 
 ### 🛠️ Tech I use
 
